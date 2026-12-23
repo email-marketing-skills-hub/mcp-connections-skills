@@ -1,0 +1,24 @@
+{
+  "name": "mcp-connections-skills",
+  "displayName": "MCP Connections - Automations.app",
+  "version": "1.0.0",
+  "description": "12 MCP connection skills for remote servers, OAuth, API keys, tool discovery, scoped agent access, safe gateway mapping, troubleshooting and revocation.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/mcp-connections-skills",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Model Context Protocol",
+    "MCP connections",
+    "Streamable HTTP",
+    "OAuth",
+    "AI agents",
+    "agent skills",
+    "tool safety",
+    "MCP gateway"
+  ]
+}
